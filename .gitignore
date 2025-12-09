@@ -1,0 +1,14 @@
+# Build outputs
+/out/
+*.class
+
+# IDE files
+*.iml
+/.idea/
+
+# Environment and cache
+.env
+data/title_cache.properties
+
+# macOS
+.DS_Store
